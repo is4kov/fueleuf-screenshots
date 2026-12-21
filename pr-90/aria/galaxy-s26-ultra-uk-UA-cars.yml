@@ -1,0 +1,38 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Авто" [level=1]
+  - link "Додати авто":
+    - /url: "#/cars/new"
+  - list:
+    - listitem:
+      - link "car-a make-a · model-a · plate-a Бензин Газ (LPG)":
+        - /url: "#/cars/00000000-0000-4000-8000-0000000000ca"
+        - text: car-a make-a · model-a · plate-a
+        - list:
+          - listitem: Бензин
+          - listitem: Газ (LPG)
+    - listitem:
+      - link "car-b make-b · model-b Електрика":
+        - /url: "#/cars/00000000-0000-4000-8000-0000000000cb"
+        - text: car-b make-b · model-b
+        - list:
+          - listitem: Електрика
+  - group: Архів (1)
+- navigation "Основні розділи":
+  - list:
+    - listitem:
+      - link "Головна":
+        - /url: "#/"
+    - listitem:
+      - link "Витрати":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Додати":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Авто":
+        - /url: "#/cars"
+    - listitem:
+      - link "Налаштування":
+        - /url: "#/settings"
+- status

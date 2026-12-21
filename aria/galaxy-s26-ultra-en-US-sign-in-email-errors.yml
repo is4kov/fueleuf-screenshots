@@ -1,0 +1,8 @@
+- main:
+  - heading "Sign in to FueLeuf" [level=1]
+  - paragraph: Enter your email and we will send you a sign-in code.
+  - text: Email
+  - textbox "Email" [invalid]: member-a
+  - paragraph: This email looks wrong. Please check it.
+  - button "Get code"
+- status

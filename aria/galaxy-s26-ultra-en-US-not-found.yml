@@ -1,0 +1,6 @@
+- main:
+  - heading "Page not found" [level=1]
+  - paragraph: This page does not exist. The link may be out of date.
+  - link "Go to home":
+    - /url: "#/"
+- status

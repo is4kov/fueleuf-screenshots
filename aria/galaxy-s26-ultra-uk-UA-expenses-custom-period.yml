@@ -1,0 +1,38 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Витрати" [level=1]
+  - text: Авто
+  - combobox "Авто":
+    - option "Усі авто" [selected]
+    - option "car-a"
+    - option "car-b"
+  - text: Період
+  - combobox "Період":
+    - option "Останні 30 днів"
+    - option "Цей місяць"
+    - option "Цей рік"
+    - option "Увесь час"
+    - option "Свої дати" [selected]
+  - text: З
+  - textbox "З": 2026-06-10
+  - text: По
+  - textbox "По" [invalid]: 2026-01-01
+  - paragraph: Дата початку пізніша за дату кінця.
+- navigation "Основні розділи":
+  - list:
+    - listitem:
+      - link "Головна":
+        - /url: "#/"
+    - listitem:
+      - link "Витрати":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Додати":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Авто":
+        - /url: "#/cars"
+    - listitem:
+      - link "Налаштування":
+        - /url: "#/settings"
+- status

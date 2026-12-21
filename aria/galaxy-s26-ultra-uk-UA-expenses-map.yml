@@ -1,0 +1,93 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Витрати" [level=1]
+  - text: Авто
+  - combobox "Авто":
+    - option "Усі авто" [selected]
+    - option "car-a"
+    - option "car-b"
+  - text: Період
+  - combobox "Період":
+    - option "Останні 30 днів" [selected]
+    - option "Цей місяць"
+    - option "Цей рік"
+    - option "Увесь час"
+    - option "Свої дати"
+  - region "Витрачено":
+    - heading "Витрачено" [level=2]
+    - button "Показати за категоріями"
+    - list:
+      - listitem:
+        - paragraph: car-a 11 520,00 ₴
+        - paragraph: "Оплачено бонусами: 150,00 ₴"
+        - paragraph: 5 записів
+  - region "Записи":
+    - heading "Записи" [level=2]
+    - list:
+      - listitem:
+        - group:
+          - text: "Пальне 1 850,00 ₴ 14 черв. 2026 р. car-a 2 фото Водій: member-a"
+          - term: Пальне
+          - definition: Газ (LPG)
+          - term: Кількість
+          - definition: 42,5 л
+          - term: Сплачено за л
+          - definition: 43,53 ₴
+          - term: Повний бак
+          - definition: Так
+          - term: Одометр
+          - definition: 131 250 км
+          - term: Місце
+          - definition:
+            - button "Показати на мапі"
+            - link "Відкрити в Картах":
+              - /url: geo:50.45000,30.52000?q=50.45000,30.52000
+            - dialog "Місце":
+              - heading "Місце" [level=2]
+              - region "Мапа":
+                - img
+                - button "Наблизити"
+                - button "Віддалити"
+                - text: ©
+                - link "учасники OpenStreetMap":
+                  - /url: https://www.openstreetmap.org/copyright
+              - link "Відкрити в Картах":
+                - /url: geo:50.45000,30.52000?q=50.45000,30.52000
+              - button "Закрити"
+          - region "Фото":
+            - list:
+              - listitem:
+                - button "Відкрити фото 1":
+                  - img "Фото 1"
+              - listitem:
+                - button "Відкрити фото 2":
+                  - img "Фото 2"
+          - paragraph: "Додано: member-a, 14 черв. 2026 р., 19:20"
+          - link "Змінити":
+            - /url: "#/expenses/00000000-0000-4000-8000-00000000e001/edit"
+      - listitem:
+        - group: "Пальне 1 200,00 ₴ + 150,00 ₴ бонусами 10 черв. 2026 р. car-a Водій: member-b"
+      - listitem:
+        - group: "Мийка 350,00 ₴ 8 черв. 2026 р. car-a Водій: member-a"
+      - listitem:
+        - group: "Техобслуговування 6 400,00 ₴ 20 трав. 2026 р. car-a Водій: member-a"
+      - listitem:
+        - group: "Пальне 1 720,00 ₴ 18 трав. 2026 р. car-a Водій: member-a"
+- navigation "Основні розділи":
+  - list:
+    - listitem:
+      - link "Головна":
+        - /url: "#/"
+    - listitem:
+      - link "Витрати":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Додати":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Авто":
+        - /url: "#/cars"
+    - listitem:
+      - link "Налаштування":
+        - /url: "#/settings"
+- status

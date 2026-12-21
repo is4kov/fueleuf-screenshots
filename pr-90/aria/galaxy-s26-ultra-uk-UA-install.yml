@@ -1,0 +1,14 @@
+- main:
+  - heading "Як встановити FueLeuf" [level=1]
+  - paragraph: "FueLeuf не потрібно шукати в App Store чи Google Play: додайте його на екран телефона, і він працюватиме як звичайний застосунок."
+  - region "Android":
+    - heading "Android" [level=2]
+    - list:
+      - listitem: Відкрийте це посилання в Chrome.
+      - listitem: Натисніть меню «⋮» угорі праворуч.
+      - listitem: Виберіть «Додати на головний екран» або «Установити додаток».
+      - listitem: "Підтвердьте: «Установити»."
+      - listitem: Відкривайте FueLeuf з нової іконки на головному екрані.
+  - link "На головну":
+    - /url: "#/"
+- status

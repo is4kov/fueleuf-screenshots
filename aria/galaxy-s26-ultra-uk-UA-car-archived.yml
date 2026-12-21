@@ -1,0 +1,36 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "car-c" [level=1]
+  - paragraph: Це авто в архіві. Його історія зберігається.
+  - status
+  - region "Останні за категоріями":
+    - heading "Останні за категоріями" [level=2]
+    - paragraph: Ще немає жодної витрати.
+  - region "Пальне":
+    - heading "Пальне" [level=2]
+    - list:
+      - listitem: Дизель
+  - term: Початковий пробіг
+  - definition: 0 км
+  - link "Редагувати":
+    - /url: "#/cars/00000000-0000-4000-8000-0000000000cc/edit"
+  - link "Усі авто":
+    - /url: "#/cars"
+- navigation "Основні розділи":
+  - list:
+    - listitem:
+      - link "Головна":
+        - /url: "#/"
+    - listitem:
+      - link "Витрати":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Додати":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Авто":
+        - /url: "#/cars"
+    - listitem:
+      - link "Налаштування":
+        - /url: "#/settings"
+- status

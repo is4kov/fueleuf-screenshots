@@ -1,0 +1,38 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Expenses" [level=1]
+  - text: Car
+  - combobox "Car":
+    - option "All cars" [selected]
+    - option "car-a"
+    - option "car-b"
+  - text: Period
+  - combobox "Period":
+    - option "Last 30 days"
+    - option "This month"
+    - option "This year"
+    - option "All time"
+    - option "Custom dates" [selected]
+  - text: From
+  - textbox "From": 2026-06-10
+  - text: To
+  - textbox "To" [invalid]: 2026-01-01
+  - paragraph: The start date is after the end date.
+- navigation "Main sections":
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: "#/"
+    - listitem:
+      - link "Expenses":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Add":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Cars":
+        - /url: "#/cars"
+    - listitem:
+      - link "Settings":
+        - /url: "#/settings"
+- status

@@ -1,0 +1,5 @@
+- main:
+  - heading "Something went wrong" [level=1]
+  - paragraph: Try reloading the app. If the error comes back, let the developer know.
+  - link "Go to home":
+    - /url: /fueleuf/

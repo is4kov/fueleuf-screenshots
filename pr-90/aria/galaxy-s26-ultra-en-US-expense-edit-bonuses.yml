@@ -1,0 +1,100 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Edit expense" [level=1]
+  - text: Car
+  - combobox "Car":
+    - option "Choose…"
+    - option "car-a" [selected]
+    - option "car-b"
+  - text: Category
+  - combobox "Category":
+    - option "Choose…"
+    - option "Fuel" [selected]
+    - option "Maintenance"
+    - option "Tires & wheels"
+    - option "Repair"
+    - option "Parts"
+    - option "Car wash"
+    - option "Parking"
+    - option "Insurance"
+    - option "Taxes and fees"
+    - option "Other"
+  - text: Date
+  - textbox "Date": 2026-06-10
+  - text: Money paid, ₴
+  - paragraph: Money paid, without the bonuses. Can be 0.
+  - textbox "Money paid, ₴": "1200"
+  - checkbox "Free"
+  - text: Free
+  - paragraph: For example, a warranty service.
+  - checkbox "Paid partly or fully with bonuses" [checked]
+  - text: Paid partly or fully with bonuses Bonuses used, ₴
+  - paragraph: How much the bonuses covered (from the receipt).
+  - textbox "Bonuses used, ₴": "150"
+  - group "Fuel type":
+    - text: Fuel type
+    - radio "Petrol" [checked]
+    - text: Petrol
+    - radio "LPG"
+    - text: LPG
+  - text: Quantity, l
+  - textbox "Quantity, l": "22.3"
+  - checkbox "Approximately (quantity)" [checked]
+  - text: Approximately
+  - status: You paid ≈ ₴60.54 per l.
+  - text: Pump price per l, ₴ (optional)
+  - paragraph: The price on the pump, before discounts.
+  - textbox "Pump price per l, ₴ (optional)"
+  - checkbox "Full tank"
+  - text: Full tank
+  - paragraph: Tick it if you filled until the pump clicked off. It is used to count consumption.
+  - text: Odometer, km
+  - paragraph: "Previous entry: 130,000 km on May 20, 2026."
+  - textbox "Odometer, km": "130900"
+  - checkbox "Approximately (odometer)"
+  - text: Approximately
+  - checkbox "Someone else's expense" [checked]
+  - text: Someone else's expense Driver
+  - combobox "Driver":
+    - option "Choose…"
+    - option "member-b" [selected]
+  - text: What was done (optional)
+  - paragraph: "For example: oil change and filters."
+  - textbox "What was done (optional)"
+  - group "Location":
+    - text: Location
+    - status
+    - button "Use my location"
+    - button "Pick on map"
+  - status
+  - status
+  - group "Photos":
+    - text: Photos
+    - paragraph: Receipts, purchase papers or any other document. Only your family can see them.
+    - text: Add photos
+    - button "Add photos"
+    - text: 0 of 20 photos
+  - button "Save"
+  - region "Delete":
+    - heading "Delete" [level=2]
+    - button "Delete expense"
+  - link "Back":
+    - /url: "#/cars/00000000-0000-4000-8000-0000000000ca"
+- navigation "Main sections":
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: "#/"
+    - listitem:
+      - link "Expenses":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Add":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Cars":
+        - /url: "#/cars"
+    - listitem:
+      - link "Settings":
+        - /url: "#/settings"
+- status

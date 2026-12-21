@@ -1,0 +1,95 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Add expense" [level=1]
+  - text: Car
+  - combobox "Car":
+    - option "Choose…"
+    - option "car-a" [selected]
+    - option "car-b"
+  - text: Category
+  - combobox "Category":
+    - option "Choose…"
+    - option "Fuel" [selected]
+    - option "Maintenance"
+    - option "Tires & wheels"
+    - option "Repair"
+    - option "Parts"
+    - option "Car wash"
+    - option "Parking"
+    - option "Insurance"
+    - option "Taxes and fees"
+    - option "Other"
+  - text: Date
+  - textbox "Date": 2026-06-15
+  - text: Total paid, ₴
+  - paragraph: The total from the receipt, discounts included.
+  - textbox "Total paid, ₴" [invalid]
+  - paragraph: Enter the amount paid.
+  - checkbox "Free"
+  - text: Free
+  - paragraph: For example, a warranty service.
+  - checkbox "Paid partly or fully with bonuses"
+  - text: Paid partly or fully with bonuses
+  - group "Fuel type":
+    - text: Fuel type
+    - radio "Petrol"
+    - text: Petrol
+    - radio "LPG"
+    - text: LPG
+    - paragraph: Choose the fuel.
+  - text: Quantity, l
+  - textbox "Quantity, l" [invalid]
+  - paragraph: Enter how much fuel you bought.
+  - checkbox "Approximately (quantity)"
+  - text: Approximately
+  - status
+  - text: Pump price per l, ₴ (optional)
+  - paragraph: The price on the pump, before discounts.
+  - textbox "Pump price per l, ₴ (optional)"
+  - checkbox "Full tank"
+  - text: Full tank
+  - paragraph: Tick it if you filled until the pump clicked off. It is used to count consumption.
+  - text: Odometer, km
+  - paragraph: "Previous entry: 131,250 km on Jun 14, 2026."
+  - textbox "Odometer, km" [invalid]
+  - paragraph: Enter the odometer reading.
+  - checkbox "Someone else's expense"
+  - text: Someone else's expense What was done (optional)
+  - paragraph: "For example: oil change and filters."
+  - textbox "What was done (optional)"
+  - group "Location":
+    - text: Location
+    - status
+    - button "Use my location"
+    - button "Pick on map"
+  - status
+  - status
+  - group "Photos":
+    - text: Photos
+    - paragraph: Receipts, purchase papers or any other document. Only your family can see them.
+    - paragraph: A photo of a fuel receipt or the dashboard fills in what it can read. Photos are read on your phone only.
+    - status
+    - text: Add photos
+    - button "Add photos"
+    - text: 0 of 20 photos
+  - button "Save expense"
+  - link "Cancel":
+    - /url: "#/"
+- navigation "Main sections":
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: "#/"
+    - listitem:
+      - link "Expenses":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Add":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Cars":
+        - /url: "#/cars"
+    - listitem:
+      - link "Settings":
+        - /url: "#/settings"
+- status

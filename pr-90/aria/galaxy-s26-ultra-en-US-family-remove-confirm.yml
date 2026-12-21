@@ -1,0 +1,35 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Family" [level=1]
+  - paragraph: family-a
+  - link "Invite to the family":
+    - /url: "#/family/invite"
+  - region "Members":
+    - heading "Members" [level=2]
+    - list "Members":
+      - listitem: member-a (you) Admin
+      - listitem:
+        - text: member-b
+        - paragraph: Remove member-b from the family? They lose access to the app; their records stay. A new invite brings them back.
+        - button "Yes, remove"
+        - button "Cancel"
+    - paragraph: A family has one admin. The role can go to a member who has an account.
+    - paragraph: A removed member loses access, but their expenses stay in the history.
+- navigation "Main sections":
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: "#/"
+    - listitem:
+      - link "Expenses":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Add":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Cars":
+        - /url: "#/cars"
+    - listitem:
+      - link "Settings":
+        - /url: "#/settings"
+- status

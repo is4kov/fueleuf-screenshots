@@ -1,0 +1,34 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Сім'я" [level=1]
+  - paragraph: family-a
+  - link "Запросити в сім'ю":
+    - /url: "#/family/invite"
+  - region "Учасники":
+    - heading "Учасники" [level=2]
+    - list "Учасники":
+      - listitem: member-a (ви) Адміністратор
+      - listitem:
+        - text: member-b
+        - button "Зробити адміністратором"
+        - button "Вилучити з сім'ї"
+    - paragraph: Адміністратор у сім'ї один. Щоб передати роль, потрібен учасник з обліковим записом.
+    - paragraph: Вилучений учасник втрачає доступ, але його витрати залишаються в історії.
+- navigation "Основні розділи":
+  - list:
+    - listitem:
+      - link "Головна":
+        - /url: "#/"
+    - listitem:
+      - link "Витрати":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Додати":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Авто":
+        - /url: "#/cars"
+    - listitem:
+      - link "Налаштування":
+        - /url: "#/settings"
+- status

@@ -1,0 +1,114 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Edit expense" [level=1]
+  - text: Car
+  - combobox "Car":
+    - option "Choose…"
+    - option "car-a" [selected]
+    - option "car-b"
+  - text: Category
+  - combobox "Category":
+    - option "Choose…"
+    - option "Fuel" [selected]
+    - option "Maintenance"
+    - option "Tires & wheels"
+    - option "Repair"
+    - option "Parts"
+    - option "Car wash"
+    - option "Parking"
+    - option "Insurance"
+    - option "Taxes and fees"
+    - option "Other"
+  - text: Date
+  - textbox "Date": 2026-06-14
+  - text: Total paid, ₴
+  - paragraph: The total from the receipt, discounts included.
+  - textbox "Total paid, ₴": "1850"
+  - checkbox "Free"
+  - text: Free
+  - paragraph: For example, a warranty service.
+  - checkbox "Paid partly or fully with bonuses"
+  - text: Paid partly or fully with bonuses
+  - group "Fuel type":
+    - text: Fuel type
+    - radio "Petrol"
+    - text: Petrol
+    - radio "LPG" [checked]
+    - text: LPG
+  - text: Quantity, l
+  - textbox "Quantity, l": "42.5"
+  - checkbox "Approximately (quantity)"
+  - text: Approximately
+  - status: You paid ₴43.53 per l.
+  - text: Pump price per l, ₴ (optional)
+  - paragraph: The price on the pump, before discounts.
+  - textbox "Pump price per l, ₴ (optional)"
+  - checkbox "Full tank" [checked]
+  - text: Full tank
+  - paragraph: Tick it if you filled until the pump clicked off. It is used to count consumption.
+  - text: Odometer, km
+  - paragraph: "Previous entry: 130,900 km on Jun 10, 2026."
+  - textbox "Odometer, km": "131250"
+  - checkbox "Approximately (odometer)"
+  - text: Approximately
+  - checkbox "Someone else's expense"
+  - text: Someone else's expense What was done (optional)
+  - paragraph: "For example: oil change and filters."
+  - textbox "What was done (optional)"
+  - group "Location":
+    - text: Location
+    - status: Location added
+    - button "Change"
+    - button "Remove"
+    - dialog "Where was it?":
+      - heading "Where was it?" [level=2]
+      - paragraph: Move the map so the pin is on the place
+      - region "Map":
+        - button "Zoom in"
+        - button "Zoom out"
+        - text: ©
+        - link "OpenStreetMap contributors":
+          - /url: https://www.openstreetmap.org/copyright
+      - button "Done"
+      - button "Cancel"
+  - status
+  - status
+  - group "Photos":
+    - text: Photos
+    - paragraph: Receipts, purchase papers or any other document. Only your family can see them.
+    - list:
+      - listitem:
+        - button "Open photo 1":
+          - img "Photo 1"
+        - button "Remove photo 1"
+      - listitem:
+        - button "Open photo 2":
+          - img "Photo 2"
+        - button "Remove photo 2"
+    - text: Add photos
+    - button "Add photos"
+    - text: 2 of 20 photos
+  - button "Save"
+  - region "Delete":
+    - heading "Delete" [level=2]
+    - button "Delete expense"
+  - link "Back":
+    - /url: "#/cars/00000000-0000-4000-8000-0000000000ca"
+- navigation "Main sections":
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: "#/"
+    - listitem:
+      - link "Expenses":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Add":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Cars":
+        - /url: "#/cars"
+    - listitem:
+      - link "Settings":
+        - /url: "#/settings"
+- status

@@ -1,0 +1,54 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Витрати" [level=1]
+  - text: Авто
+  - combobox "Авто":
+    - option "Усі авто" [selected]
+    - option "car-a"
+    - option "car-b"
+  - text: Період
+  - combobox "Період":
+    - option "Останні 30 днів" [selected]
+    - option "Цей місяць"
+    - option "Цей рік"
+    - option "Увесь час"
+    - option "Свої дати"
+  - region "Витрачено":
+    - heading "Витрачено" [level=2]
+    - button "Показати за категоріями"
+    - list:
+      - listitem:
+        - paragraph: car-a 11 520,00 ₴
+        - paragraph: "Оплачено бонусами: 150,00 ₴"
+        - paragraph: 5 записів
+  - region "Записи":
+    - heading "Записи" [level=2]
+    - list:
+      - listitem:
+        - group: "Пальне 1 850,00 ₴ 14 черв. 2026 р. car-a 2 фото Водій: member-a"
+      - listitem:
+        - group: "Пальне 1 200,00 ₴ + 150,00 ₴ бонусами 10 черв. 2026 р. car-a Водій: member-b"
+      - listitem:
+        - group: "Мийка 350,00 ₴ 8 черв. 2026 р. car-a Водій: member-a"
+      - listitem:
+        - group: "Техобслуговування 6 400,00 ₴ 20 трав. 2026 р. car-a Водій: member-a"
+      - listitem:
+        - group: "Пальне 1 720,00 ₴ 18 трав. 2026 р. car-a Водій: member-a"
+- navigation "Основні розділи":
+  - list:
+    - listitem:
+      - link "Головна":
+        - /url: "#/"
+    - listitem:
+      - link "Витрати":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Додати":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Авто":
+        - /url: "#/cars"
+    - listitem:
+      - link "Налаштування":
+        - /url: "#/settings"
+- status

@@ -1,0 +1,63 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Edit car" [level=1]
+  - text: Name
+  - paragraph: How the family calls it, e.g. "Grey car".
+  - textbox "Name": car-a
+  - group "Fuels":
+    - text: Fuels
+    - paragraph: Pick every fuel the car takes. A bi-fuel car takes two, e.g. petrol and LPG.
+    - checkbox "Petrol" [checked]
+    - text: Petrol
+    - checkbox "Diesel"
+    - text: Diesel
+    - checkbox "LPG" [checked]
+    - text: LPG
+    - checkbox "CNG (methane)"
+    - text: CNG (methane)
+    - checkbox "Electric"
+    - text: Electric
+  - group "Drivers of this car":
+    - text: Drivers of this car
+    - paragraph: They can be chosen as the driver in this car's expenses.
+    - checkbox "member-a" [checked]
+    - text: member-a
+    - checkbox "member-b" [checked]
+    - text: member-b
+  - text: Make (optional)
+  - textbox "Make (optional)": make-a
+  - text: Model (optional)
+  - textbox "Model (optional)": model-a
+  - text: Year (optional)
+  - textbox "Year (optional)": "2018"
+  - text: Plate (optional)
+  - textbox "Plate (optional)": plate-a
+  - text: Starting odometer, km (optional)
+  - paragraph: What the odometer shows now. Leave blank for 0.
+  - textbox "Starting odometer, km (optional)": "120000"
+  - button "Save"
+  - region "Archive":
+    - heading "Archive" [level=2]
+    - paragraph: Archive car-a? It moves to the archive and is no longer offered for new entries; its history stays.
+    - button "Archive"
+    - button "Cancel"
+  - link "Back to the car":
+    - /url: "#/cars/00000000-0000-4000-8000-0000000000ca"
+- navigation "Main sections":
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: "#/"
+    - listitem:
+      - link "Expenses":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Add":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Cars":
+        - /url: "#/cars"
+    - listitem:
+      - link "Settings":
+        - /url: "#/settings"
+- status

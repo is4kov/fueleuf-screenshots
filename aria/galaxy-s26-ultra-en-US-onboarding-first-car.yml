@@ -1,0 +1,59 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Add your first car" [level=1]
+  - paragraph: Add the car the family drives. You can add more cars later in the Cars tab.
+  - text: Name
+  - paragraph: How the family calls it, e.g. "Grey car".
+  - textbox "Name"
+  - group "Fuels":
+    - text: Fuels
+    - paragraph: Pick every fuel the car takes. A bi-fuel car takes two, e.g. petrol and LPG.
+    - checkbox "Petrol"
+    - text: Petrol
+    - checkbox "Diesel"
+    - text: Diesel
+    - checkbox "LPG"
+    - text: LPG
+    - checkbox "CNG (methane)"
+    - text: CNG (methane)
+    - checkbox "Electric"
+    - text: Electric
+  - group "Drivers of this car":
+    - text: Drivers of this car
+    - paragraph: They can be chosen as the driver in this car's expenses.
+    - checkbox "member-a" [checked]
+    - text: member-a
+    - checkbox "member-b" [checked]
+    - text: member-b
+  - text: Make (optional)
+  - textbox "Make (optional)"
+  - text: Model (optional)
+  - textbox "Model (optional)"
+  - text: Year (optional)
+  - textbox "Year (optional)"
+  - text: Plate (optional)
+  - textbox "Plate (optional)"
+  - text: Starting odometer, km (optional)
+  - paragraph: What the odometer shows now. Leave blank for 0.
+  - textbox "Starting odometer, km (optional)"
+  - button "Add car"
+  - link "Skip for now":
+    - /url: "#/family/invite"
+- navigation "Main sections":
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: "#/"
+    - listitem:
+      - link "Expenses":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Add":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Cars":
+        - /url: "#/cars"
+    - listitem:
+      - link "Settings":
+        - /url: "#/settings"
+- status

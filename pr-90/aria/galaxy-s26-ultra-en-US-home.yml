@@ -1,0 +1,36 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "FueLeuf" [level=1]
+  - region "Reminders":
+    - heading "Reminders" [level=2]
+    - list:
+      - listitem:
+        - paragraph: "car-a: Tires & wheels Overdue"
+        - text: Due Jun 1, 2026
+        - 'button "Dismiss the reminder: car-a: Tires & wheels"': Dismiss
+      - listitem:
+        - paragraph: "car-a: Insurance Soon"
+        - text: Due Jun 20, 2026
+        - 'button "Dismiss the reminder: car-a: Insurance"': Dismiss
+  - status
+  - paragraph: Your car expense log will live here.
+  - link "How to install FueLeuf on your phone":
+    - /url: "#/install"
+- navigation "Main sections":
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: "#/"
+    - listitem:
+      - link "Expenses":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Add":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Cars":
+        - /url: "#/cars"
+    - listitem:
+      - link "Settings":
+        - /url: "#/settings"
+- status

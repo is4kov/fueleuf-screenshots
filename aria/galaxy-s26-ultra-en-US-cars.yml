@@ -1,0 +1,38 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Cars" [level=1]
+  - link "Add car":
+    - /url: "#/cars/new"
+  - list:
+    - listitem:
+      - link "car-a make-a · model-a · plate-a Petrol LPG":
+        - /url: "#/cars/00000000-0000-4000-8000-0000000000ca"
+        - text: car-a make-a · model-a · plate-a
+        - list:
+          - listitem: Petrol
+          - listitem: LPG
+    - listitem:
+      - link "car-b make-b · model-b Electric":
+        - /url: "#/cars/00000000-0000-4000-8000-0000000000cb"
+        - text: car-b make-b · model-b
+        - list:
+          - listitem: Electric
+  - group: Archived (1)
+- navigation "Main sections":
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: "#/"
+    - listitem:
+      - link "Expenses":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Add":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Cars":
+        - /url: "#/cars"
+    - listitem:
+      - link "Settings":
+        - /url: "#/settings"
+- status

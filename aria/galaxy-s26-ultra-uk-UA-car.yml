@@ -1,0 +1,65 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "car-a" [level=1]
+  - region "Нагадування":
+    - heading "Нагадування" [level=2]
+    - list:
+      - listitem:
+        - paragraph: Шини/Диски Прострочено
+        - text: "Термін: 1 черв. 2026 р."
+        - 'button "Прибрати нагадування: Шини/Диски"': Прибрати
+      - listitem:
+        - paragraph: Страхування Незабаром
+        - text: "Термін: 20 черв. 2026 р."
+        - 'button "Прибрати нагадування: Страхування"': Прибрати
+  - status
+  - region "Останні за категоріями":
+    - heading "Останні за категоріями" [level=2]
+    - list:
+      - listitem: Пальне 14 черв. 2026 р. 131 250 км 1 850,00 ₴
+      - listitem: Техобслуговування 20 трав. 2026 р. 130 000 км 6 400,00 ₴
+      - listitem: Шини/Диски 1 груд. 2025 р. 127 500 км 12 500,00 ₴
+      - listitem: Ремонт 5 січ. 2026 р. history.item.free
+      - listitem: Мийка 8 черв. 2026 р. 350,00 ₴
+      - listitem: Паркування 20 груд. 2025 р. 80,00 ₴
+      - listitem: Страхування 20 груд. 2025 р. 9 800,00 ₴
+      - listitem: Податки та збори 1 лист. 2025 р. 2 100,00 ₴
+    - link "Додати витрату":
+      - /url: "#/expenses/new?car=00000000-0000-4000-8000-0000000000ca"
+  - region "Пальне":
+    - heading "Пальне" [level=2]
+    - list:
+      - listitem: Бензин
+      - listitem: Газ (LPG)
+  - term: Марка
+  - definition: make-a
+  - term: Модель
+  - definition: model-a
+  - term: Рік
+  - definition: "2018"
+  - term: Номер
+  - definition: plate-a
+  - term: Початковий пробіг
+  - definition: 120 000 км
+  - link "Редагувати":
+    - /url: "#/cars/00000000-0000-4000-8000-0000000000ca/edit"
+  - link "Усі авто":
+    - /url: "#/cars"
+- navigation "Основні розділи":
+  - list:
+    - listitem:
+      - link "Головна":
+        - /url: "#/"
+    - listitem:
+      - link "Витрати":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Додати":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Авто":
+        - /url: "#/cars"
+    - listitem:
+      - link "Налаштування":
+        - /url: "#/settings"
+- status

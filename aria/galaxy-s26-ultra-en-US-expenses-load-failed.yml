@@ -1,0 +1,35 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Expenses" [level=1]
+  - text: Car
+  - combobox "Car":
+    - option "All cars" [selected]
+    - option "car-a"
+    - option "car-b"
+  - text: Period
+  - combobox "Period":
+    - option "Last 30 days" [selected]
+    - option "This month"
+    - option "This year"
+    - option "All time"
+    - option "Custom dates"
+  - alert: Couldn't load expenses. Check your connection and try again.
+  - button "Try again"
+- navigation "Main sections":
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: "#/"
+    - listitem:
+      - link "Expenses":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Add":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Cars":
+        - /url: "#/cars"
+    - listitem:
+      - link "Settings":
+        - /url: "#/settings"
+- status
