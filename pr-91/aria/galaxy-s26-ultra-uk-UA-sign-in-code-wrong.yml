@@ -1,0 +1,12 @@
+- main:
+  - heading "Вхід у FueLeuf" [level=1]
+  - status: Ми надіслали код на member-a@example.test. Лист може йти до хвилини; перевірте також «Спам».
+  - text: Код з листа
+  - paragraph: 6 цифр
+  - textbox "Код з листа" [invalid]
+  - paragraph: Код має містити 6 цифр.
+  - alert: Код неправильний або вже не діє. Перевірте лист або надішліть новий код.
+  - button "Увійти"
+  - button "Ще раз через 60 с" [disabled]
+  - button "Змінити email"
+- status

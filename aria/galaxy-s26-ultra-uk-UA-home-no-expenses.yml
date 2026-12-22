@@ -1,0 +1,38 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "FueLeuf" [level=1]
+  - link "Додати витрату":
+    - /url: "#/expenses/new"
+  - status
+  - region "Витрачено за 30 днів":
+    - heading "Витрачено за 30 днів" [level=2]
+    - list:
+      - listitem:
+        - link "car-a Немає витрат":
+          - /url: "#/expenses?car=00000000-0000-4000-8000-0000000000ca"
+      - listitem:
+        - link "car-b Немає витрат":
+          - /url: "#/expenses?car=00000000-0000-4000-8000-0000000000cb"
+  - region "Останні записи":
+    - heading "Останні записи" [level=2]
+    - paragraph: Витрат ще немає.
+  - link "Як встановити FueLeuf на телефон":
+    - /url: "#/install"
+- navigation "Основні розділи":
+  - list:
+    - listitem:
+      - link "Головна":
+        - /url: "#/"
+    - listitem:
+      - link "Витрати":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Додати":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Авто":
+        - /url: "#/cars"
+    - listitem:
+      - link "Налаштування":
+        - /url: "#/settings"
+- status

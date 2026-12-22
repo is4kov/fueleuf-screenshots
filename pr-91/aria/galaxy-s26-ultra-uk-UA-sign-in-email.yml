@@ -1,0 +1,7 @@
+- main:
+  - heading "Вхід у FueLeuf" [level=1]
+  - paragraph: Введіть email, і ми надішлемо на нього код для входу.
+  - text: Email
+  - textbox "Email"
+  - button "Отримати код"
+- status

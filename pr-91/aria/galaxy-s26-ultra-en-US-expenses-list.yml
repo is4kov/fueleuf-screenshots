@@ -1,0 +1,54 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Expenses" [level=1]
+  - text: Car
+  - combobox "Car":
+    - option "All cars" [selected]
+    - option "car-a"
+    - option "car-b"
+  - text: Period
+  - combobox "Period":
+    - option "Last 30 days" [selected]
+    - option "This month"
+    - option "This year"
+    - option "All time"
+    - option "Custom dates"
+  - region "Spent":
+    - heading "Spent" [level=2]
+    - button "Show by category"
+    - list:
+      - listitem:
+        - paragraph: car-a ₴11,520.00
+        - paragraph: "Paid with bonuses: ₴150.00"
+        - paragraph: 5 entries
+  - region "Entries":
+    - heading "Entries" [level=2]
+    - list:
+      - listitem:
+        - group: "Fuel ₴1,850.00 Jun 14, 2026 car-a 2 photos Driver: member-a"
+      - listitem:
+        - group: "Fuel ₴1,200.00 + ₴150.00 in bonuses Jun 10, 2026 car-a Driver: member-b"
+      - listitem:
+        - group: "Car wash ₴350.00 Jun 8, 2026 car-a Driver: member-a"
+      - listitem:
+        - group: "Maintenance ₴6,400.00 May 20, 2026 car-a Driver: member-a"
+      - listitem:
+        - group: "Fuel ₴1,720.00 May 18, 2026 car-a Driver: member-a"
+- navigation "Main sections":
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: "#/"
+    - listitem:
+      - link "Expenses":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Add":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Cars":
+        - /url: "#/cars"
+    - listitem:
+      - link "Settings":
+        - /url: "#/settings"
+- status

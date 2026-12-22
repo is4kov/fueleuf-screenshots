@@ -1,0 +1,84 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "FueLeuf" [level=1]
+  - link "Додати витрату":
+    - /url: "#/expenses/new"
+  - region "Нагадування":
+    - heading "Нагадування" [level=2]
+    - list:
+      - listitem:
+        - paragraph: "car-a: Шини/Диски Прострочено"
+        - text: "Термін: 1 черв. 2026 р."
+        - 'button "Прибрати нагадування: car-a: Шини/Диски"': Прибрати
+      - listitem:
+        - paragraph: "car-a: Страхування Незабаром"
+        - text: "Термін: 20 черв. 2026 р."
+        - 'button "Прибрати нагадування: car-a: Страхування"': Прибрати
+  - status
+  - region "Витрачено за 30 днів":
+    - heading "Витрачено за 30 днів" [level=2]
+    - list:
+      - listitem:
+        - 'link "car-a 11 520,00 ₴ Оплачено бонусами: 150,00 ₴ 5 записів"':
+          - /url: "#/expenses?car=00000000-0000-4000-8000-0000000000ca"
+      - listitem:
+        - link "car-b Немає витрат":
+          - /url: "#/expenses?car=00000000-0000-4000-8000-0000000000cb"
+  - region "Останні записи":
+    - heading "Останні записи" [level=2]
+    - list:
+      - listitem:
+        - group:
+          - text: "Пальне 1 850,00 ₴ 14 черв. 2026 р. car-a 2 фото Водій: member-a"
+          - term: Пальне
+          - definition: Газ (LPG)
+          - term: Кількість
+          - definition: 42,5 л
+          - term: Сплачено за л
+          - definition: 43,53 ₴
+          - term: Повний бак
+          - definition: Так
+          - term: Одометр
+          - definition: 131 250 км
+          - term: Місце
+          - definition:
+            - button "Показати на мапі"
+            - link "Відкрити в Картах":
+              - /url: geo:50.45000,30.52000?q=50.45000,30.52000
+          - region "Фото":
+            - list:
+              - listitem:
+                - button "Відкрити фото 1":
+                  - img "Фото 1"
+              - listitem:
+                - button "Відкрити фото 2":
+                  - img "Фото 2"
+          - paragraph: "Додано: member-a, 14 черв. 2026 р., 19:20"
+          - link "Змінити":
+            - /url: "#/expenses/00000000-0000-4000-8000-00000000e001/edit"
+      - listitem:
+        - group: "Пальне 1 200,00 ₴ + 150,00 ₴ бонусами 10 черв. 2026 р. car-a Водій: member-b"
+      - listitem:
+        - group: "Мийка 350,00 ₴ 8 черв. 2026 р. car-a Водій: member-a"
+    - link "Усі витрати":
+      - /url: "#/expenses"
+  - link "Як встановити FueLeuf на телефон":
+    - /url: "#/install"
+- navigation "Основні розділи":
+  - list:
+    - listitem:
+      - link "Головна":
+        - /url: "#/"
+    - listitem:
+      - link "Витрати":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Додати":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Авто":
+        - /url: "#/cars"
+    - listitem:
+      - link "Налаштування":
+        - /url: "#/settings"
+- status

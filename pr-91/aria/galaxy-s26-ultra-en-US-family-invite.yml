@@ -1,0 +1,32 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Invite" [level=1]
+  - paragraph: Create a link and send it to a relative in a messenger. One link is for one person and works for 24 hours. They sign in with their email and join the family.
+  - button "Create link"
+  - region "Active links":
+    - heading "Active links" [level=2]
+    - list "Active links":
+      - listitem:
+        - text: Works until Jun 16, 2026, 10:00 AM
+        - button "Revoke the link that works until Jun 16, 2026, 10:00 AM": Revoke
+    - paragraph: A revoked, used or expired link no longer works.
+  - link "Back to the family":
+    - /url: "#/family"
+- navigation "Main sections":
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: "#/"
+    - listitem:
+      - link "Expenses":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Add":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Cars":
+        - /url: "#/cars"
+    - listitem:
+      - link "Settings":
+        - /url: "#/settings"
+- status

@@ -1,0 +1,9 @@
+- main:
+  - heading "Запрошення в сім'ю" [level=1]
+  - paragraph: Термін дії посилання минув. Попросіть адміністратора сім'ї надіслати нове.
+  - link "До застосунку":
+    - /url: "#/"
+  - paragraph:
+    - text: Ви увійшли як member-a@example.test.
+    - button "Вийти"
+- status

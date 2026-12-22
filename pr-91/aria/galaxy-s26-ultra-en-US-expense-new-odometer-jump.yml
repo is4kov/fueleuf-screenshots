@@ -1,0 +1,79 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Add expense" [level=1]
+  - text: Car
+  - combobox "Car":
+    - option "Choose…"
+    - option "car-a" [selected]
+    - option "car-b"
+  - text: Category
+  - combobox "Category":
+    - option "Choose…"
+    - option "Fuel"
+    - option "Maintenance" [selected]
+    - option "Tires & wheels"
+    - option "Repair"
+    - option "Parts"
+    - option "Car wash"
+    - option "Parking"
+    - option "Insurance"
+    - option "Taxes and fees"
+    - option "Other"
+  - text: Date
+  - textbox "Date": 2026-06-15
+  - text: Total paid, ₴
+  - paragraph: The total from the receipt, discounts included.
+  - textbox "Total paid, ₴": "1500"
+  - checkbox "Free"
+  - text: Free
+  - paragraph: For example, a warranty service.
+  - text: Odometer, km (optional)
+  - paragraph: "Previous entry: 131,250 km on Jun 14, 2026."
+  - textbox "Odometer, km (optional)": "140000"
+  - checkbox "Approximately (odometer)"
+  - text: Approximately
+  - checkbox "Someone else's expense"
+  - text: Someone else's expense What was done (optional)
+  - paragraph: "For example: oil change and filters."
+  - textbox "What was done (optional)"
+  - group "Location":
+    - text: Location
+    - status
+    - button "Use my location"
+    - button "Pick on map"
+  - status
+  - checkbox "Remind me"
+  - text: Remind me
+  - paragraph: The whole family sees the reminder in the app. The next entry of the same car and category clears it.
+  - status
+  - group "Photos":
+    - text: Photos
+    - paragraph: Receipts, purchase papers or any other document. Only your family can see them.
+    - paragraph: A photo of a fuel receipt or the dashboard fills in what it can read. Photos are read on your phone only.
+    - status
+    - text: Add photos
+    - button "Add photos"
+    - text: 0 of 20 photos
+  - paragraph: That's 8,750 km since the previous entry on Jun 14, 2026. Is that right?
+  - button "Yes, save"
+  - button "No, fix it"
+  - link "Cancel":
+    - /url: "#/"
+- navigation "Main sections":
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: "#/"
+    - listitem:
+      - link "Expenses":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Add":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Cars":
+        - /url: "#/cars"
+    - listitem:
+      - link "Settings":
+        - /url: "#/settings"
+- status

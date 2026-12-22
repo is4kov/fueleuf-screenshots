@@ -1,0 +1,37 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "FueLeuf" [level=1]
+  - status
+  - link "Add car":
+    - /url: "#/cars/new"
+  - region "Latest entries":
+    - heading "Latest entries" [level=2]
+    - list:
+      - listitem:
+        - group: "Fuel ₴1,850.00 Jun 14, 2026 car-a 2 photos Driver: member-a"
+      - listitem:
+        - group: "Fuel ₴1,200.00 + ₴150.00 in bonuses Jun 10, 2026 car-a Driver: member-b"
+      - listitem:
+        - group: "Car wash ₴350.00 Jun 8, 2026 car-a Driver: member-a"
+    - link "All expenses":
+      - /url: "#/expenses"
+  - link "How to install FueLeuf on your phone":
+    - /url: "#/install"
+- navigation "Main sections":
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: "#/"
+    - listitem:
+      - link "Expenses":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Add":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Cars":
+        - /url: "#/cars"
+    - listitem:
+      - link "Settings":
+        - /url: "#/settings"
+- status

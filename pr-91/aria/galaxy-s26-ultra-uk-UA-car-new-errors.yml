@@ -1,0 +1,60 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Додати авто" [level=1]
+  - text: Назва
+  - paragraph: Як його називають у сім'ї, наприклад «Сіра».
+  - textbox "Назва" [invalid]
+  - paragraph: Введіть назву.
+  - group "Пальне":
+    - text: Пальне
+    - paragraph: Позначте все пальне, яке бере авто. Авто з ГБО бере два, наприклад бензин і газ.
+    - checkbox "Бензин"
+    - text: Бензин
+    - checkbox "Дизель"
+    - text: Дизель
+    - checkbox "Газ (LPG)"
+    - text: Газ (LPG)
+    - checkbox "Метан (CNG)"
+    - text: Метан (CNG)
+    - checkbox "Електрика"
+    - text: Електрика
+    - paragraph: Позначте хоча б один вид пального.
+  - group "Водії цього авто":
+    - text: Водії цього авто
+    - paragraph: Їх можна буде обрати водієм у витратах цього авто.
+    - checkbox "member-a" [checked]
+    - text: member-a
+    - checkbox "member-b" [checked]
+    - text: member-b
+  - text: Марка (необов'язково)
+  - textbox "Марка (необов'язково)"
+  - text: Модель (необов'язково)
+  - textbox "Модель (необов'язково)"
+  - text: Рік випуску (необов'язково)
+  - textbox "Рік випуску (необов'язково)"
+  - text: Номер (необов'язково)
+  - textbox "Номер (необов'язково)"
+  - text: Початковий пробіг, км (необов'язково)
+  - paragraph: Що зараз показує одометр. Якщо не заповнити, буде 0.
+  - textbox "Початковий пробіг, км (необов'язково)"
+  - button "Додати авто"
+  - link "До списку авто":
+    - /url: "#/cars"
+- navigation "Основні розділи":
+  - list:
+    - listitem:
+      - link "Головна":
+        - /url: "#/"
+    - listitem:
+      - link "Витрати":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Додати":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Авто":
+        - /url: "#/cars"
+    - listitem:
+      - link "Налаштування":
+        - /url: "#/settings"
+- status

@@ -1,0 +1,35 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Family" [level=1]
+  - paragraph: family-a
+  - link "Invite to the family":
+    - /url: "#/family/invite"
+  - region "Members":
+    - heading "Members" [level=2]
+    - list "Members":
+      - listitem: member-a (you) Admin
+      - listitem:
+        - text: member-b
+        - paragraph: Hand the admin role to member-b? You become a regular member and cannot take the role back yourself.
+        - button "Yes, hand over"
+        - button "Cancel"
+    - paragraph: A family has one admin. The role can go to a member who has an account.
+    - paragraph: A removed member loses access, but their expenses stay in the history.
+- navigation "Main sections":
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: "#/"
+    - listitem:
+      - link "Expenses":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Add":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Cars":
+        - /url: "#/cars"
+    - listitem:
+      - link "Settings":
+        - /url: "#/settings"
+- status

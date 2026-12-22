@@ -1,6 +1,8 @@
 - banner: FueLeuf family-a
 - main:
   - heading "FueLeuf" [level=1]
+  - link "Add expense":
+    - /url: "#/expenses/new"
   - region "Reminders":
     - heading "Reminders" [level=2]
     - list:
@@ -13,7 +15,26 @@
         - text: Due Jun 20, 2026
         - 'button "Dismiss the reminder: car-a: Insurance"': Dismiss
   - status
-  - paragraph: Your car expense log will live here.
+  - region "Spent in 30 days":
+    - heading "Spent in 30 days" [level=2]
+    - list:
+      - listitem:
+        - 'link "car-a ₴11,520.00 Paid with bonuses: ₴150.00 5 entries"':
+          - /url: "#/expenses?car=00000000-0000-4000-8000-0000000000ca"
+      - listitem:
+        - link "car-b No expenses":
+          - /url: "#/expenses?car=00000000-0000-4000-8000-0000000000cb"
+  - region "Latest entries":
+    - heading "Latest entries" [level=2]
+    - list:
+      - listitem:
+        - group: "Fuel ₴1,850.00 Jun 14, 2026 car-a 2 photos Driver: member-a"
+      - listitem:
+        - group: "Fuel ₴1,200.00 + ₴150.00 in bonuses Jun 10, 2026 car-a Driver: member-b"
+      - listitem:
+        - group: "Car wash ₴350.00 Jun 8, 2026 car-a Driver: member-a"
+    - link "All expenses":
+      - /url: "#/expenses"
   - link "How to install FueLeuf on your phone":
     - /url: "#/install"
 - navigation "Main sections":

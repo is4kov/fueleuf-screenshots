@@ -1,0 +1,9 @@
+- main:
+  - heading "Запрошення в сім'ю" [level=1]
+  - paragraph: Ви вже в сім'ї «family-a». Поки що можна бути лише в одній сім'ї.
+  - link "До застосунку":
+    - /url: "#/"
+  - paragraph:
+    - text: Ви увійшли як member-a@example.test.
+    - button "Вийти"
+- status

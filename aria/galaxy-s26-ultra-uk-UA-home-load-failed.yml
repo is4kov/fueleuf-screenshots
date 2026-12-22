@@ -1,0 +1,39 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "FueLeuf" [level=1]
+  - link "Додати витрату":
+    - /url: "#/expenses/new"
+  - region "Нагадування":
+    - heading "Нагадування" [level=2]
+    - list:
+      - listitem:
+        - paragraph: "car-a: Шини/Диски Прострочено"
+        - text: "Термін: 1 черв. 2026 р."
+        - 'button "Прибрати нагадування: car-a: Шини/Диски"': Прибрати
+      - listitem:
+        - paragraph: "car-a: Страхування Незабаром"
+        - text: "Термін: 20 черв. 2026 р."
+        - 'button "Прибрати нагадування: car-a: Страхування"': Прибрати
+  - status
+  - alert: Не вдалося завантажити витрати. Перевірте з'єднання і спробуйте ще раз.
+  - button "Спробувати ще"
+  - link "Як встановити FueLeuf на телефон":
+    - /url: "#/install"
+- navigation "Основні розділи":
+  - list:
+    - listitem:
+      - link "Головна":
+        - /url: "#/"
+    - listitem:
+      - link "Витрати":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Додати":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Авто":
+        - /url: "#/cars"
+    - listitem:
+      - link "Налаштування":
+        - /url: "#/settings"
+- status

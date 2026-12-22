@@ -1,0 +1,17 @@
+- main:
+  - heading "Welcome to FueLeuf" [level=1]
+  - paragraph: "Create your family: it holds your cars, drivers and every expense. You become its admin and can invite your relatives."
+  - paragraph: "Were you invited to a family? Then do not create a new one: open the invite link instead."
+  - text: Your name
+  - paragraph: This is how others in the family see you.
+  - textbox "Your name" [invalid]
+  - paragraph: Enter your name.
+  - text: Family name
+  - paragraph: For example, your last name.
+  - textbox "Family name" [invalid]
+  - paragraph: Enter the family name.
+  - button "Create family"
+  - paragraph:
+    - text: Signed in as member-a@example.test.
+    - button "Sign out"
+- status

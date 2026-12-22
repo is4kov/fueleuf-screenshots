@@ -1,0 +1,65 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "car-a" [level=1]
+  - region "Reminders":
+    - heading "Reminders" [level=2]
+    - list:
+      - listitem:
+        - paragraph: Tires & wheels Overdue
+        - text: Due Jun 1, 2026
+        - 'button "Dismiss the reminder: Tires & wheels"': Dismiss
+      - listitem:
+        - paragraph: Insurance Soon
+        - text: Due Jun 20, 2026
+        - 'button "Dismiss the reminder: Insurance"': Dismiss
+  - status
+  - region "Latest by category":
+    - heading "Latest by category" [level=2]
+    - list:
+      - listitem: Fuel Jun 14, 2026 131,250 km ₴1,850.00
+      - listitem: Maintenance May 20, 2026 130,000 km ₴6,400.00
+      - listitem: Tires & wheels Dec 1, 2025 127,500 km ₴12,500.00
+      - listitem: Repair Jan 5, 2026 history.item.free
+      - listitem: Car wash Jun 8, 2026 ₴350.00
+      - listitem: Parking Dec 20, 2025 ₴80.00
+      - listitem: Insurance Dec 20, 2025 ₴9,800.00
+      - listitem: Taxes and fees Nov 1, 2025 ₴2,100.00
+    - link "Add expense":
+      - /url: "#/expenses/new?car=00000000-0000-4000-8000-0000000000ca"
+  - region "Fuels":
+    - heading "Fuels" [level=2]
+    - list:
+      - listitem: Petrol
+      - listitem: LPG
+  - term: Make
+  - definition: make-a
+  - term: Model
+  - definition: model-a
+  - term: Year
+  - definition: "2018"
+  - term: Plate
+  - definition: plate-a
+  - term: Starting odometer
+  - definition: 120,000 km
+  - link "Edit":
+    - /url: "#/cars/00000000-0000-4000-8000-0000000000ca/edit"
+  - link "All cars":
+    - /url: "#/cars"
+- navigation "Main sections":
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: "#/"
+    - listitem:
+      - link "Expenses":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Add":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Cars":
+        - /url: "#/cars"
+    - listitem:
+      - link "Settings":
+        - /url: "#/settings"
+- status

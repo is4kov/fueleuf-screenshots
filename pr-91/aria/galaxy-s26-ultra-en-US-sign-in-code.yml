@@ -1,0 +1,10 @@
+- main:
+  - heading "Sign in to FueLeuf" [level=1]
+  - status: We sent a code to member-a@example.test. It can take up to a minute; check your spam folder too.
+  - text: Code from the email
+  - paragraph: 6 digits
+  - textbox "Code from the email"
+  - button "Sign in"
+  - button "Again in 60 s" [disabled]
+  - button "Change email"
+- status

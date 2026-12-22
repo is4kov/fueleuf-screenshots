@@ -1,0 +1,24 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Редагувати витрату" [level=1]
+  - paragraph: Такої витрати немає, або її видалили.
+  - link "На головну":
+    - /url: "#/"
+- navigation "Основні розділи":
+  - list:
+    - listitem:
+      - link "Головна":
+        - /url: "#/"
+    - listitem:
+      - link "Витрати":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Додати":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Авто":
+        - /url: "#/cars"
+    - listitem:
+      - link "Налаштування":
+        - /url: "#/settings"
+- status

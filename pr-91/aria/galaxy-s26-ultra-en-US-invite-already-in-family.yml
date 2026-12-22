@@ -1,0 +1,9 @@
+- main:
+  - heading "Family invite" [level=1]
+  - paragraph: You are already in the family "family-a". For now a person can be in one family only.
+  - link "Go to the app":
+    - /url: "#/"
+  - paragraph:
+    - text: Signed in as member-a@example.test.
+    - button "Sign out"
+- status

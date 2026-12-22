@@ -1,0 +1,24 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Edit expense" [level=1]
+  - paragraph: This expense does not exist or was deleted.
+  - link "Go to home":
+    - /url: "#/"
+- navigation "Main sections":
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: "#/"
+    - listitem:
+      - link "Expenses":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Add":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Cars":
+        - /url: "#/cars"
+    - listitem:
+      - link "Settings":
+        - /url: "#/settings"
+- status
