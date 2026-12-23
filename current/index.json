@@ -59,6 +59,16 @@
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
   },
+  "galaxy-s26-ultra-en-US-expense-edit-photo-delete-refused.jpg": {
+    "issue": 60,
+    "pr": 99,
+    "title": "Members delete only their own photos"
+  },
+  "galaxy-s26-ultra-en-US-expense-edit-photos-member.jpg": {
+    "issue": 60,
+    "pr": 99,
+    "title": "Members delete only their own photos"
+  },
   "galaxy-s26-ultra-en-US-expense-edit.jpg": {
     "issue": 83,
     "pr": 84,
@@ -343,6 +353,16 @@
     "issue": 83,
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
+  },
+  "galaxy-s26-ultra-uk-UA-expense-edit-photo-delete-refused.jpg": {
+    "issue": 60,
+    "pr": 99,
+    "title": "Members delete only their own photos"
+  },
+  "galaxy-s26-ultra-uk-UA-expense-edit-photos-member.jpg": {
+    "issue": 60,
+    "pr": 99,
+    "title": "Members delete only their own photos"
   },
   "galaxy-s26-ultra-uk-UA-expense-edit.jpg": {
     "issue": 83,
@@ -629,6 +649,16 @@
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
   },
+  "iphone-17-pro-en-US-expense-edit-photo-delete-refused.jpg": {
+    "issue": 60,
+    "pr": 99,
+    "title": "Members delete only their own photos"
+  },
+  "iphone-17-pro-en-US-expense-edit-photos-member.jpg": {
+    "issue": 60,
+    "pr": 99,
+    "title": "Members delete only their own photos"
+  },
   "iphone-17-pro-en-US-expense-edit.jpg": {
     "issue": 83,
     "pr": 84,
@@ -913,6 +943,16 @@
     "issue": 83,
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
+  },
+  "iphone-17-pro-uk-UA-expense-edit-photo-delete-refused.jpg": {
+    "issue": 60,
+    "pr": 99,
+    "title": "Members delete only their own photos"
+  },
+  "iphone-17-pro-uk-UA-expense-edit-photos-member.jpg": {
+    "issue": 60,
+    "pr": 99,
+    "title": "Members delete only their own photos"
   },
   "iphone-17-pro-uk-UA-expense-edit.jpg": {
     "issue": 83,
