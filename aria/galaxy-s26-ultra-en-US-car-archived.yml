@@ -6,6 +6,9 @@
   - region "Latest by category":
     - heading "Latest by category" [level=2]
     - paragraph: No expenses yet.
+  - region "Fuel consumption":
+    - heading "Fuel consumption" [level=2]
+    - paragraph: To count consumption, we need two fill-ups marked "Full tank".
   - region "Fuels":
     - heading "Fuels" [level=2]
     - list:

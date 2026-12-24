@@ -1,8 +1,8 @@
 {
   "galaxy-s26-ultra-en-US-car-archived.jpg": {
-    "issue": 83,
-    "pr": 84,
-    "title": "Take app screenshots automatically in CI"
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
   },
   "galaxy-s26-ultra-en-US-car-edit-archive-confirm.jpg": {
     "issue": 83,
@@ -14,6 +14,11 @@
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
   },
+  "galaxy-s26-ultra-en-US-car-electric.jpg": {
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
+  },
   "galaxy-s26-ultra-en-US-car-new-errors.jpg": {
     "issue": 83,
     "pr": 84,
@@ -24,10 +29,20 @@
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
   },
+  "galaxy-s26-ultra-en-US-car-one-fuel.jpg": {
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
+  },
+  "galaxy-s26-ultra-en-US-car-petrol-electric.jpg": {
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
+  },
   "galaxy-s26-ultra-en-US-car.jpg": {
-    "issue": 83,
-    "pr": 84,
-    "title": "Take app screenshots automatically in CI"
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
   },
   "galaxy-s26-ultra-en-US-cars-archived-open.jpg": {
     "issue": 83,
@@ -73,6 +88,11 @@
     "issue": 83,
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
+  },
+  "galaxy-s26-ultra-en-US-expense-new-charge.jpg": {
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
   },
   "galaxy-s26-ultra-en-US-expense-new-errors.jpg": {
     "issue": 83,
@@ -123,6 +143,11 @@
     "issue": 83,
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
+  },
+  "galaxy-s26-ultra-en-US-expenses-entry-charge-open.jpg": {
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
   },
   "galaxy-s26-ultra-en-US-expenses-entry-open.jpg": {
     "issue": 83,
@@ -295,9 +320,9 @@
     "title": "Take app screenshots automatically in CI"
   },
   "galaxy-s26-ultra-uk-UA-car-archived.jpg": {
-    "issue": 83,
-    "pr": 84,
-    "title": "Take app screenshots automatically in CI"
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
   },
   "galaxy-s26-ultra-uk-UA-car-edit-archive-confirm.jpg": {
     "issue": 83,
@@ -309,6 +334,11 @@
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
   },
+  "galaxy-s26-ultra-uk-UA-car-electric.jpg": {
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
+  },
   "galaxy-s26-ultra-uk-UA-car-new-errors.jpg": {
     "issue": 83,
     "pr": 84,
@@ -319,10 +349,20 @@
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
   },
+  "galaxy-s26-ultra-uk-UA-car-one-fuel.jpg": {
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
+  },
+  "galaxy-s26-ultra-uk-UA-car-petrol-electric.jpg": {
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
+  },
   "galaxy-s26-ultra-uk-UA-car.jpg": {
-    "issue": 83,
-    "pr": 84,
-    "title": "Take app screenshots automatically in CI"
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
   },
   "galaxy-s26-ultra-uk-UA-cars-archived-open.jpg": {
     "issue": 83,
@@ -368,6 +408,11 @@
     "issue": 83,
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
+  },
+  "galaxy-s26-ultra-uk-UA-expense-new-charge.jpg": {
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
   },
   "galaxy-s26-ultra-uk-UA-expense-new-errors.jpg": {
     "issue": 83,
@@ -418,6 +463,11 @@
     "issue": 83,
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
+  },
+  "galaxy-s26-ultra-uk-UA-expenses-entry-charge-open.jpg": {
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
   },
   "galaxy-s26-ultra-uk-UA-expenses-entry-open.jpg": {
     "issue": 83,
@@ -590,9 +640,9 @@
     "title": "Take app screenshots automatically in CI"
   },
   "iphone-17-pro-en-US-car-archived.jpg": {
-    "issue": 83,
-    "pr": 84,
-    "title": "Take app screenshots automatically in CI"
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
   },
   "iphone-17-pro-en-US-car-edit-archive-confirm.jpg": {
     "issue": 83,
@@ -604,6 +654,11 @@
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
   },
+  "iphone-17-pro-en-US-car-electric.jpg": {
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
+  },
   "iphone-17-pro-en-US-car-new-errors.jpg": {
     "issue": 83,
     "pr": 84,
@@ -614,10 +669,20 @@
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
   },
+  "iphone-17-pro-en-US-car-one-fuel.jpg": {
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
+  },
+  "iphone-17-pro-en-US-car-petrol-electric.jpg": {
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
+  },
   "iphone-17-pro-en-US-car.jpg": {
-    "issue": 83,
-    "pr": 84,
-    "title": "Take app screenshots automatically in CI"
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
   },
   "iphone-17-pro-en-US-cars-archived-open.jpg": {
     "issue": 83,
@@ -663,6 +728,11 @@
     "issue": 83,
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
+  },
+  "iphone-17-pro-en-US-expense-new-charge.jpg": {
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
   },
   "iphone-17-pro-en-US-expense-new-errors.jpg": {
     "issue": 83,
@@ -713,6 +783,11 @@
     "issue": 83,
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
+  },
+  "iphone-17-pro-en-US-expenses-entry-charge-open.jpg": {
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
   },
   "iphone-17-pro-en-US-expenses-entry-open.jpg": {
     "issue": 83,
@@ -885,9 +960,9 @@
     "title": "Take app screenshots automatically in CI"
   },
   "iphone-17-pro-uk-UA-car-archived.jpg": {
-    "issue": 83,
-    "pr": 84,
-    "title": "Take app screenshots automatically in CI"
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
   },
   "iphone-17-pro-uk-UA-car-edit-archive-confirm.jpg": {
     "issue": 83,
@@ -899,6 +974,11 @@
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
   },
+  "iphone-17-pro-uk-UA-car-electric.jpg": {
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
+  },
   "iphone-17-pro-uk-UA-car-new-errors.jpg": {
     "issue": 83,
     "pr": 84,
@@ -909,10 +989,20 @@
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
   },
+  "iphone-17-pro-uk-UA-car-one-fuel.jpg": {
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
+  },
+  "iphone-17-pro-uk-UA-car-petrol-electric.jpg": {
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
+  },
   "iphone-17-pro-uk-UA-car.jpg": {
-    "issue": 83,
-    "pr": 84,
-    "title": "Take app screenshots automatically in CI"
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
   },
   "iphone-17-pro-uk-UA-cars-archived-open.jpg": {
     "issue": 83,
@@ -958,6 +1048,11 @@
     "issue": 83,
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
+  },
+  "iphone-17-pro-uk-UA-expense-new-charge.jpg": {
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
   },
   "iphone-17-pro-uk-UA-expense-new-errors.jpg": {
     "issue": 83,
@@ -1008,6 +1103,11 @@
     "issue": 83,
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
+  },
+  "iphone-17-pro-uk-UA-expenses-entry-charge-open.jpg": {
+    "issue": 102,
+    "pr": 103,
+    "title": "Show fuel consumption on car page"
   },
   "iphone-17-pro-uk-UA-expenses-entry-open.jpg": {
     "issue": 83,

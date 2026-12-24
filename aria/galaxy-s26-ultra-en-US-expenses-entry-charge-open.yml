@@ -1,0 +1,59 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Expenses" [level=1]
+  - text: Car
+  - combobox "Car":
+    - option "All cars"
+    - option "car-a"
+    - option "car-b" [selected]
+  - text: Period
+  - combobox "Period":
+    - option "Last 30 days" [selected]
+    - option "This month"
+    - option "This year"
+    - option "All time"
+    - option "Custom dates"
+  - region "Spent":
+    - heading "Spent" [level=2]
+    - button "Show by category"
+    - list:
+      - listitem:
+        - paragraph: car-b ₴1,700.00
+        - paragraph: 1 entry
+  - region "Entries":
+    - heading "Entries" [level=2]
+    - list:
+      - listitem:
+        - group:
+          - text: "Fuel ₴1,700.00 Jun 9, 2026 car-b Driver: member-a"
+          - term: Fuel
+          - definition: Electric
+          - term: Quantity
+          - definition: 38 kWh
+          - term: Paid per kWh
+          - definition: ₴44.74
+          - term: Fully charged
+          - definition: "Yes"
+          - term: Odometer
+          - definition: 81,300 km
+          - paragraph: Added by member-a, Jun 9, 2026, 11:00 AM
+          - link "Edit":
+            - /url: "#/expenses/00000000-0000-4000-8000-00000000e013/edit"
+- navigation "Main sections":
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: "#/"
+    - listitem:
+      - link "Expenses":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Add":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Cars":
+        - /url: "#/cars"
+    - listitem:
+      - link "Settings":
+        - /url: "#/settings"
+- status

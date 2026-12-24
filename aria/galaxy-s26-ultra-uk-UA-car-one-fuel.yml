@@ -1,0 +1,44 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "car-c" [level=1]
+  - status
+  - region "Останні за категоріями":
+    - heading "Останні за категоріями" [level=2]
+    - list:
+      - listitem: Пальне 9 черв. 2026 р. 81 300 км 1 700,00 ₴
+    - link "Додати витрату":
+      - /url: "#/expenses/new?car=00000000-0000-4000-8000-0000000000cc"
+  - region "Витрата пального":
+    - heading "Витрата пального" [level=2]
+    - term: В середньому
+    - definition: ≈ 6,6 л / 100 км
+    - term: Останній бак
+    - definition: 6,3 л / 100 км
+  - region "Пальне":
+    - heading "Пальне" [level=2]
+    - list:
+      - listitem: Дизель
+  - term: Початковий пробіг
+  - definition: 0 км
+  - link "Редагувати":
+    - /url: "#/cars/00000000-0000-4000-8000-0000000000cc/edit"
+  - link "Усі авто":
+    - /url: "#/cars"
+- navigation "Основні розділи":
+  - list:
+    - listitem:
+      - link "Головна":
+        - /url: "#/"
+    - listitem:
+      - link "Витрати":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Додати":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Авто":
+        - /url: "#/cars"
+    - listitem:
+      - link "Налаштування":
+        - /url: "#/settings"
+- status

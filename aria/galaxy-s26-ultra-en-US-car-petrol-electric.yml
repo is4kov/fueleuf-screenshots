@@ -1,0 +1,55 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "car-b" [level=1]
+  - status
+  - region "Latest by category":
+    - heading "Latest by category" [level=2]
+    - list:
+      - listitem: Fuel Jun 9, 2026 81,300 km ₴1,700.00
+    - link "Add expense":
+      - /url: "#/expenses/new?car=00000000-0000-4000-8000-0000000000cb"
+  - region "Energy consumption":
+    - heading "Energy consumption" [level=2]
+    - heading "Petrol" [level=3]
+    - term: Average
+    - definition: ≈ 6.6 l / 100 km
+    - term: Last tank
+    - definition: ≈ 6.3 l / 100 km
+    - heading "Electric" [level=3]
+    - paragraph: To count consumption, we need two charges marked "Fully charged".
+    - paragraph: "Approximate: the car runs on more than one fuel or energy source."
+  - region "Fuels":
+    - heading "Fuels" [level=2]
+    - list:
+      - listitem: Petrol
+      - listitem: Electric
+  - term: Make
+  - definition: make-b
+  - term: Model
+  - definition: model-b
+  - term: Year
+  - definition: "2023"
+  - term: Starting odometer
+  - definition: 0 km
+  - link "Edit":
+    - /url: "#/cars/00000000-0000-4000-8000-0000000000cb/edit"
+  - link "All cars":
+    - /url: "#/cars"
+- navigation "Main sections":
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: "#/"
+    - listitem:
+      - link "Expenses":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Add":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Cars":
+        - /url: "#/cars"
+    - listitem:
+      - link "Settings":
+        - /url: "#/settings"
+- status

@@ -26,6 +26,16 @@
       - listitem: Taxes and fees Nov 1, 2025 ₴2,100.00
     - link "Add expense":
       - /url: "#/expenses/new?car=00000000-0000-4000-8000-0000000000ca"
+  - region "Fuel consumption":
+    - heading "Fuel consumption" [level=2]
+    - heading "Petrol" [level=3]
+    - paragraph: To count consumption, we need two fill-ups marked "Full tank".
+    - heading "LPG" [level=3]
+    - term: Average
+    - definition: ≈ 10.0 l / 100 km
+    - term: Last tank
+    - definition: ≈ 9.4 l / 100 km
+    - paragraph: "Approximate: the car runs on more than one fuel or energy source."
   - region "Fuels":
     - heading "Fuels" [level=2]
     - list:

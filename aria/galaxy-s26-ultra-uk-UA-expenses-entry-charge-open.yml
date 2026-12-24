@@ -1,0 +1,59 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Витрати" [level=1]
+  - text: Авто
+  - combobox "Авто":
+    - option "Усі авто"
+    - option "car-a"
+    - option "car-b" [selected]
+  - text: Період
+  - combobox "Період":
+    - option "Останні 30 днів" [selected]
+    - option "Цей місяць"
+    - option "Цей рік"
+    - option "Увесь час"
+    - option "Свої дати"
+  - region "Витрачено":
+    - heading "Витрачено" [level=2]
+    - button "Показати за категоріями"
+    - list:
+      - listitem:
+        - paragraph: car-b 1 700,00 ₴
+        - paragraph: 1 запис
+  - region "Записи":
+    - heading "Записи" [level=2]
+    - list:
+      - listitem:
+        - group:
+          - text: "Пальне 1 700,00 ₴ 9 черв. 2026 р. car-b Водій: member-a"
+          - term: Пальне
+          - definition: Електрика
+          - term: Кількість
+          - definition: 38 кВт·год
+          - term: Сплачено за кВт·год
+          - definition: 44,74 ₴
+          - term: Повний заряд
+          - definition: Так
+          - term: Одометр
+          - definition: 81 300 км
+          - paragraph: "Додано: member-a, 9 черв. 2026 р., 11:00"
+          - link "Змінити":
+            - /url: "#/expenses/00000000-0000-4000-8000-00000000e013/edit"
+- navigation "Основні розділи":
+  - list:
+    - listitem:
+      - link "Головна":
+        - /url: "#/"
+    - listitem:
+      - link "Витрати":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Додати":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Авто":
+        - /url: "#/cars"
+    - listitem:
+      - link "Налаштування":
+        - /url: "#/settings"
+- status
