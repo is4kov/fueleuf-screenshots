@@ -1,0 +1,70 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Settings" [level=1]
+  - region "Account":
+    - heading "Account" [level=2]
+    - text: Name
+    - textbox "Name": member-a
+    - button "Save"
+    - button "Cancel"
+    - status
+    - term: Email
+    - definition: member-a@example.test
+  - region "Family":
+    - heading "Family" [level=2]
+    - term: Family name
+    - definition: family-a
+    - 'button "Change: Family name"': Change
+    - status
+    - link "Family members":
+      - /url: "#/family"
+  - region "Reminders":
+    - heading "Reminders" [level=2]
+    - paragraph: How early reminders show, for the whole family. Whichever comes first counts.
+    - text: Before the date
+    - combobox "Before the date":
+      - option "2 days"
+      - option "7 days" [selected]
+      - option "2 weeks"
+      - option "1 month"
+    - text: Before the mileage
+    - combobox "Before the mileage":
+      - option "50 km"
+      - option "100 km"
+      - option "250 km"
+      - option "500 km" [selected]
+    - status
+  - region "Notifications":
+    - heading "Notifications" [level=2]
+    - checkbox "Notifications on this device" [disabled]
+    - text: Notifications on this device
+    - paragraph: When someone else adds an expense for a car you drive.
+    - paragraph: Notifications are turned off in your phone's settings. Turn them on there for FueLeuf.
+  - region "Language":
+    - heading "Language" [level=2]
+    - text: Language
+    - combobox "Language":
+      - option "UA · українська"
+      - option "US · English" [selected]
+  - region "Sign out":
+    - heading "Sign out" [level=2]
+    - paragraph: You sign out on this device only. To sign in again you will need a code from your email.
+    - button "Sign out"
+- navigation "Main sections":
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: "#/"
+    - listitem:
+      - link "Expenses":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Add":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Cars":
+        - /url: "#/cars"
+    - listitem:
+      - link "Settings":
+        - /url: "#/settings"
+- status

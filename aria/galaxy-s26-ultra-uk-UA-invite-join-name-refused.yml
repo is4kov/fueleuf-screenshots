@@ -1,0 +1,12 @@
+- main:
+  - heading "Запрошення в сім'ю" [level=1]
+  - paragraph: Вас запрошують у сім'ю «family-a». Введіть своє ім'я, щоб приєднатися.
+  - text: Ваше ім'я
+  - paragraph: Так вас бачитимуть інші в сім'ї.
+  - textbox "Ваше ім'я" [invalid]: ...
+  - paragraph: Додайте хоча б одну літеру або цифру.
+  - button "Приєднатися"
+  - paragraph:
+    - text: Ви увійшли як member-a@example.test.
+    - button "Вийти"
+- status

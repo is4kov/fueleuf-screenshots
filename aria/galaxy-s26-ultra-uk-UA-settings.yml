@@ -5,11 +5,16 @@
     - heading "Обліковий запис" [level=2]
     - term: Ім'я
     - definition: member-a
+    - 'button "Змінити: Ім''я"': Змінити
+    - status
     - term: Email
     - definition: member-a@example.test
   - region "Сім'я":
     - heading "Сім'я" [level=2]
-    - paragraph: family-a
+    - term: Назва сім'ї
+    - definition: family-a
+    - 'button "Змінити: Назва сім''ї"': Змінити
+    - status
     - link "Учасники сім'ї":
       - /url: "#/family"
   - region "Нагадування":

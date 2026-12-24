@@ -254,6 +254,11 @@
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
   },
+  "galaxy-s26-ultra-en-US-invite-join-name-refused.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
   "galaxy-s26-ultra-en-US-invite-join.jpg": {
     "issue": 83,
     "pr": 84,
@@ -274,15 +279,50 @@
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
   },
+  "galaxy-s26-ultra-en-US-onboarding-name-rules.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
   "galaxy-s26-ultra-en-US-onboarding.jpg": {
     "issue": 83,
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
   },
+  "galaxy-s26-ultra-en-US-settings-family-name-failed.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
+  "galaxy-s26-ultra-en-US-settings-member.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
+  "galaxy-s26-ultra-en-US-settings-name-edit.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
+  "galaxy-s26-ultra-en-US-settings-name-refused.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
+  "galaxy-s26-ultra-en-US-settings-name-saved.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
+  "galaxy-s26-ultra-en-US-settings-name-too-long.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
   "galaxy-s26-ultra-en-US-settings.jpg": {
-    "issue": 83,
-    "pr": 84,
-    "title": "Take app screenshots automatically in CI"
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
   },
   "galaxy-s26-ultra-en-US-sign-in-code-wrong.jpg": {
     "issue": 83,
@@ -574,6 +614,11 @@
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
   },
+  "galaxy-s26-ultra-uk-UA-invite-join-name-refused.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
   "galaxy-s26-ultra-uk-UA-invite-join.jpg": {
     "issue": 83,
     "pr": 84,
@@ -594,15 +639,50 @@
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
   },
+  "galaxy-s26-ultra-uk-UA-onboarding-name-rules.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
   "galaxy-s26-ultra-uk-UA-onboarding.jpg": {
     "issue": 83,
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
   },
+  "galaxy-s26-ultra-uk-UA-settings-family-name-failed.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
+  "galaxy-s26-ultra-uk-UA-settings-member.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
+  "galaxy-s26-ultra-uk-UA-settings-name-edit.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
+  "galaxy-s26-ultra-uk-UA-settings-name-refused.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
+  "galaxy-s26-ultra-uk-UA-settings-name-saved.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
+  "galaxy-s26-ultra-uk-UA-settings-name-too-long.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
   "galaxy-s26-ultra-uk-UA-settings.jpg": {
-    "issue": 83,
-    "pr": 84,
-    "title": "Take app screenshots automatically in CI"
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
   },
   "galaxy-s26-ultra-uk-UA-sign-in-code-wrong.jpg": {
     "issue": 83,
@@ -894,6 +974,11 @@
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
   },
+  "iphone-17-pro-en-US-invite-join-name-refused.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
   "iphone-17-pro-en-US-invite-join.jpg": {
     "issue": 83,
     "pr": 84,
@@ -914,15 +999,50 @@
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
   },
+  "iphone-17-pro-en-US-onboarding-name-rules.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
   "iphone-17-pro-en-US-onboarding.jpg": {
     "issue": 83,
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
   },
+  "iphone-17-pro-en-US-settings-family-name-failed.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
+  "iphone-17-pro-en-US-settings-member.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
+  "iphone-17-pro-en-US-settings-name-edit.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
+  "iphone-17-pro-en-US-settings-name-refused.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
+  "iphone-17-pro-en-US-settings-name-saved.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
+  "iphone-17-pro-en-US-settings-name-too-long.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
   "iphone-17-pro-en-US-settings.jpg": {
-    "issue": 83,
-    "pr": 84,
-    "title": "Take app screenshots automatically in CI"
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
   },
   "iphone-17-pro-en-US-sign-in-code-wrong.jpg": {
     "issue": 83,
@@ -1214,6 +1334,11 @@
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
   },
+  "iphone-17-pro-uk-UA-invite-join-name-refused.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
   "iphone-17-pro-uk-UA-invite-join.jpg": {
     "issue": 83,
     "pr": 84,
@@ -1234,15 +1359,50 @@
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
   },
+  "iphone-17-pro-uk-UA-onboarding-name-rules.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
   "iphone-17-pro-uk-UA-onboarding.jpg": {
     "issue": 83,
     "pr": 84,
     "title": "Take app screenshots automatically in CI"
   },
+  "iphone-17-pro-uk-UA-settings-family-name-failed.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
+  "iphone-17-pro-uk-UA-settings-member.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
+  "iphone-17-pro-uk-UA-settings-name-edit.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
+  "iphone-17-pro-uk-UA-settings-name-refused.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
+  "iphone-17-pro-uk-UA-settings-name-saved.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
+  "iphone-17-pro-uk-UA-settings-name-too-long.jpg": {
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
+  },
   "iphone-17-pro-uk-UA-settings.jpg": {
-    "issue": 83,
-    "pr": 84,
-    "title": "Take app screenshots automatically in CI"
+    "issue": 106,
+    "pr": 107,
+    "title": "Edit own name and family name"
   },
   "iphone-17-pro-uk-UA-sign-in-code-wrong.jpg": {
     "issue": 83,

@@ -5,11 +5,16 @@
     - heading "Account" [level=2]
     - term: Name
     - definition: member-a
+    - 'button "Change: Name"': Change
+    - status
     - term: Email
     - definition: member-a@example.test
   - region "Family":
     - heading "Family" [level=2]
-    - paragraph: family-a
+    - term: Family name
+    - definition: family-a
+    - 'button "Change: Family name"': Change
+    - status
     - link "Family members":
       - /url: "#/family"
   - region "Reminders":

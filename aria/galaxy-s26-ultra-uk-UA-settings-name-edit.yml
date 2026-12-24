@@ -1,0 +1,70 @@
+- banner: FueLeuf family-a
+- main:
+  - heading "Налаштування" [level=1]
+  - region "Обліковий запис":
+    - heading "Обліковий запис" [level=2]
+    - text: Ім'я
+    - textbox "Ім'я": member-a
+    - button "Зберегти"
+    - button "Скасувати"
+    - status
+    - term: Email
+    - definition: member-a@example.test
+  - region "Сім'я":
+    - heading "Сім'я" [level=2]
+    - term: Назва сім'ї
+    - definition: family-a
+    - 'button "Змінити: Назва сім''ї"': Змінити
+    - status
+    - link "Учасники сім'ї":
+      - /url: "#/family"
+  - region "Нагадування":
+    - heading "Нагадування" [level=2]
+    - paragraph: Наскільки завчасно показувати нагадування всій сім'ї. Спрацьовує те, що настане раніше.
+    - text: До дати
+    - combobox "До дати":
+      - option "2 дні"
+      - option "7 днів" [selected]
+      - option "2 тижні"
+      - option "1 місяць"
+    - text: До пробігу
+    - combobox "До пробігу":
+      - option "50 км"
+      - option "100 км"
+      - option "250 км"
+      - option "500 км" [selected]
+    - status
+  - region "Сповіщення":
+    - heading "Сповіщення" [level=2]
+    - checkbox "Сповіщення на цьому пристрої" [disabled]
+    - text: Сповіщення на цьому пристрої
+    - paragraph: Коли хтось інший додає витрату на авто, яким ви їздите.
+    - paragraph: Сповіщення вимкнені в налаштуваннях телефону. Увімкніть їх там для FueLeuf.
+  - region "Мова":
+    - heading "Мова" [level=2]
+    - text: Мова
+    - combobox "Мова":
+      - option "UA · українська" [selected]
+      - option "US · English"
+  - region "Вихід":
+    - heading "Вихід" [level=2]
+    - paragraph: Ви вийдете лише на цьому пристрої. Щоб увійти знову, знадобиться код з пошти.
+    - button "Вийти"
+- navigation "Основні розділи":
+  - list:
+    - listitem:
+      - link "Головна":
+        - /url: "#/"
+    - listitem:
+      - link "Витрати":
+        - /url: "#/expenses"
+    - listitem:
+      - link "Додати":
+        - /url: "#/expenses/new"
+    - listitem:
+      - link "Авто":
+        - /url: "#/cars"
+    - listitem:
+      - link "Налаштування":
+        - /url: "#/settings"
+- status
